@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+				<html lang="en">
+				<head>
+				  <meta charset="utf-8" />
+				  <meta name="viewport" content="width=device-width,initial-scale=1" />
+				  <title>Thank You — Contact Received</title>
+				  <style>
+				    html,body { height: 100%; }
+				    body {
+				      margin: 0;
+				      background: linear-gradient(180deg, #f8f6fc 0%, #f3eefb 100%);
+				      display: flex;
+				      align-items: center;
+				      justify-content: center;
+				      padding: 40px 20px;
+				      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+				      color: #2a1f3f;
+				    }
+				    .card {
+				      width: 100%;
+				      max-width: 700px;
+				      background: #ffffff;
+				      border-radius: 12px;
+				      box-shadow: 0 8px 30px rgba(43, 31, 63, 0.08);
+				      padding: 28px;
+				      box-sizing: border-box;
+				      text-align: center;
+				      border: 1px solid rgba(107,63,160,0.1);
+				    }
+				    .logo {
+				      width: 72px;
+				      height: 72px;
+				      border-radius: 14px;
+				      background: #76195D;
+				      display: flex;
+				      align-items: center;
+				      justify-content: center;
+				      color: white;
+				      font-weight: 700;
+				      font-size: 24px;
+				      margin: 0 auto 16px auto;
+				      box-shadow: 0 6px 18px rgba(107,63,160,0.2);
+				    }
+				    h1 { margin: 0 0 8px 0; font-size: 26px; color:#76195D; }
+				    p.lead { margin: 0 0 12px 0; color: #7a7090; font-size: 16px; line-height: 1.4; }
+				    .contact { margin-top: 15px; font-size: 15px; line-height: 1.5; color: #2a1f3f; text-align: left; display: inline-block; }
+				    .contact div { margin-bottom: 4px; display: flex; align-items: center; gap: 6px; }
+				    .contact i { color: #d4af37; font-style: normal; font-size: 16px; }
+				    .contact span { display: inline-block; width: 90px; font-weight: 600; color: #76195D; }
+					
+					#image{
+	display : block;
+	width:92%;
+	height:auto;
+	margin:8px;
+	}
+				  </style>
+				</head>
+				<body>
+				  <div class="card">
+				    <div class="logo"><img id="image" src="cid:logoImage"></div>
+				    <h1>Thank You! ${name}</h1>
+				    <p class="lead">${client_content}</p>
+				    <div class="contact">
+				      <div><i>📧</i><span>Email</span>${organization_mail_address}</div>
+				      <div><i>📞</i><span>Contact</span>${organization_contact}</div>
+					  <div><i>🌐</i> <span>Website</span> ${organization_website}</div>
+					  <div><i>📍</i><span>Location</span> ${organization_location}</div>
+				    </div>
+				  </div>
+				</body>
+				</html>

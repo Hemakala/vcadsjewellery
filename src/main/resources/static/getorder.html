@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vcad Jewel</title>
+<link rel="icon" href="assets/images/004.png">
+<link rel="stylesheet"
+	href="assets/vendors/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="css/common.css">
+<!-- css for header, footer & copyrights section -->
+<link rel="stylesheet" href="css/getorder.css">
+<style>
+</style>
+</head>
+
+<body class="background">
+
+	<!-- <div class="header"> -->
+	<div class="container-fluid">
+		<div class="row align-items-center justify-content-center"
+			id="logo_row">
+			<div
+				class="col-xxl-4 col-xl-4 col-lg-4 col-md-3 col-sm-3 col-3 header_line d-flex justify-content-end"
+				id="headerLine1"></div>
+			<div
+				class="col-xxl-2 col-xl-2 col-lg-2 col-md-3 col-sm-4 col-5 d-flex justify-content-center"
+				id="main_logo">
+				<img src="assets/images/vcadjewel_mainlogo.png" class="img-fluid"
+					alt="...">
+			</div>
+			<div
+				class="col-xxl-4 col-xl-4 col-lg-4 col-md-3 col-sm-3 col-3 header_line d-flex justify-content-start"
+				id="headerLine2"></div>
+		</div>
+	</div>
+	<div class="container-fluid" id="navbar">
+		<nav class="navbar navbar-expand-md navbar navbar-light">
+			<div class="container-fluid">
+				<div class="navbar-brand">
+					<!-- <a class="navbar-brand" href="home"> -->
+					<img src="assets/images/001.png" alt="" width="60" height="48"
+						class="d-inline-block align-text-top" id="navbarLogo">
+				</div>
+				<!-- </a> -->
+				<button class="navbar-toggler" type="button"
+					data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+					aria-controls="navbarNavDropdown" aria-expanded="false"
+					aria-label="Toggle navigation" id="navbarButton">
+					<!-- <span class="navbar-toggler-icon"> -->
+					<span> <img src="assets/icons/navigationbar.svg"
+						alt="Your custom icon">
+					</span>
+				</button>
+				<div class="collapse navbar-collapse justify-content-center"
+					id="navbarNavDropdown">
+					<ul class="navbar-nav">
+						<li class="nav-item"><a class="nav-link" aria-current="page"
+							href="home">HOME</a></li>
+						<li class="nav-item dropdown"><a class="nav-link" href="#"
+							id="navbarDropdownMenuLink" role="button"
+							data-bs-toggle="dropdown" aria-expanded="false"> EXPERTISE </a>
+							<ul class="dropdown-menu"
+								aria-labelledby="navbarDropdownMenuLink">
+								<li><a class="dropdown-item" href="threedmodel">3D
+										Model</a></li>
+								<li><a class="dropdown-item" href="digitalsculpting">Digital
+										Sculpting</a></li>
+								<li><a class="dropdown-item" href="render">Render</a></li>
+							</ul></li>
+						<li class="nav-item"><a class="nav-link" href="prototype">PROTOTYPE</a></li>
+						<li class="nav-item"><a class="nav-link" href="getorder">GET
+								ORDER</a></li>
+						<li class="nav-item"><a class="nav-link" href="gallery">GALLERY</a></li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+	</div>
+	<!-- header section ends -->
+
+	<div class="container">
+		<div class="row">
+			<div class="col-xs-12 justify-content-center" id="headLine">
+				<p>ORDER PROCESS AT VCAD JEWEL</p>
+			</div>
+		</div>
+		<!-- <div class="row">
+            <div id="step1" class="justify-content-center align-items-center orderProcess">
+                <img src="assets/getorderprocess/stepone_white.png" alt="" id="stepone" onmouseover="changeImage(this)"
+                    onmouseout="restoreImage(this)">
+            </div>
+            <div id="step2" class="justify-content-center align-items-center orderProcess">
+                <img src="assets/getorderprocess/steptwo_white.png" alt="" id="steptwo" onmouseover="changeImage(this)"
+                    onmouseout="restoreImage(this)">
+            </div>
+            <div id="step3" class="justify-content-center align-items-center orderProcess">
+                <img src="assets/getorderprocess/stepthree_white.png" alt="" id="stepthree"
+                    onmouseover="changeImage(this)" onmouseout="restoreImage(this)">
+            </div>
+            <div id="step4" class="justify-content-center align-items-center orderProcess">
+                <img src="assets/getorderprocess/stepfour_white.png" alt="" id="stepfour"
+                    onmouseover="changeImage(this)" onmouseout="restoreImage(this)">
+            </div>
+        </div> -->
+		<div class="d-none d-md-block" id="desktopViewProcess">
+			<div class="row justify-content-center align-items-center">
+				<div class="col-10 d-flex">
+					<div id="stepone"></div>
+				</div>
+			</div>
+			<div class="row justify-content-center align-items-center">
+				<div class="col-10 d-flex">
+					<div id="steptwo"></div>
+				</div>
+			</div>
+			<div class="row justify-content-center align-items-center">
+				<div class="col-10 d-flex">
+					<div id="stepthree"></div>
+				</div>
+			</div>
+			<div class="row justify-content-center align-items-center">
+				<div class="col-10 d-flex">
+					<div id="stepfour"></div>
+				</div>
+			</div>
+		</div>
+		<div class="d-md-none" id="mobileViewProcess">
+			<div class="row">
+				<div id="step1"
+					class="justify-content-center align-items-center orderProcess">
+					<img src="assets/getorderprocess/step1_mobile.png" alt=""
+						id="stepone">
+				</div>
+				<div id="step2"
+					class="justify-content-center align-items-center orderProcess">
+					<img src="assets/getorderprocess/step2_mobile.png" alt=""
+						id="steptwo">
+				</div>
+				<div id="step3"
+					class="justify-content-center align-items-center orderProcess">
+					<img src="assets/getorderprocess/step3_mobile.png" alt=""
+						id="stepthree">
+				</div>
+				<div id="step4"
+					class="justify-content-center align-items-center orderProcess">
+					<img src="assets/getorderprocess/step4_mobile.png" alt=""
+						id="stepfour">
+				</div>
+			</div>
+		</div>
+
+		<div class="row">
+			<form class="" id="customer_details">
+				<div class="row needs-validation" novalidate>
+					<div class="col-md-4">
+						<div class="form-floating mb-3">
+							<input type="text" class="form-control" id="full_name"
+								placeholder="" required> <label for="full_name">full
+								name <span>*</span>
+							</label>
+						</div>
+					</div>
+					<div class="col-md-4">
+						<div class="form-floating mb-3">
+							<input type="text" class="form-control" id="company_name"
+								placeholder=""> <label for="company_name">company</label>
+						</div>
+					</div>
+					<div class="col-md-4">
+						<div class="form-floating mb-3">
+							<input type="email" class="form-control" id="email_address"
+								placeholder="" required> <label for="email_address">e-mail
+								address <span>*</span>
+							</label>
+						</div>
+					</div>
+				</div>
+				<div class="row">
+					<h5>Service</h5>
+					<div class="col-12 col-sm-12 col-md-6 col-lg-3 col-xl-3 col-xxl-3">
+						<div class="form-check form-check-inline">
+							<input class="form-check-input" type="checkbox"
+								id="jewellery_design_chk_box" value="Jewellery Design">
+							<label class="form-check-label" for="jewellery_design_chk_box">Jewellery
+								Design</label>
+						</div>
+					</div>
+					<div class="col-12 col-sm-12 col-md-6 col-lg-3 col-xl-3 col-xxl-3">
+						<div class="form-check form-check-inline">
+							<input class="form-check-input" type="checkbox"
+								id="3D_CAD_modeling_Chk_Box" value="3D CAD Modeling"> <label
+								class="form-check-label" for="3D_CAD_modeling_Chk_Box">3D
+								CAD Modeling</label>
+						</div>
+					</div>
+					<div class="col-12 col-sm-12 col-md-6 col-lg-3 col-xl-3 col-xxl-3">
+						<div class="form-check form-check-inline">
+							<input class="form-check-input" type="checkbox"
+								id="digital_sculpting_chk_box" value="Digital Sculpting">
+							<label class="form-check-label" for="digital_sculpting_chk_box">Digital
+								Sculpting</label>
+						</div>
+					</div>
+					<div class="col-12 col-sm-12 col-md-6 col-lg-3 col-xl-3 col-xxl-3">
+						<div class="form-check form-check-inline">
+							<input class="form-check-input" type="checkbox"
+								id="photo_video_rendering_chk_box" value="Photo Video Rendering">
+							<label class="form-check-label"
+								for="photo_video_rendering_chk_box">Photo/Video
+								Rendering</label>
+						</div>
+					</div>
+				</div>
+				<div class="row">
+					<h5>Detailed Description</h5>
+					<div class="col-xs-12">
+						<div class="form-floating">
+							<textarea class="form-control" placeholder="Leave a comment here"
+								id="detailedDiscription" style="height: 200px"></textarea>
+							<label for="detailedDiscription"></label>
+						</div>
+					</div>
+				</div>
+				<!-- <div class="row">
+					<h5>Attachment</h5>
+					<div class="col-md-4">
+						<div class="mb-3">
+							<input class="form-control" type="file" id="attachment1">
+						</div>
+					</div>
+					<div class="col-md-4">
+						<div class="mb-3">
+							<input class="form-control" type="file" id="attachment2">
+						</div>
+					</div>
+					<div class="col-md-4">
+						<div class="mb-3">
+							<input class="form-control" type="file" id="attachment3">
+						</div>
+					</div>
+				</div> -->
+				<div class="row">
+					<div style="display: flex">
+
+						<h5>Attachment</h5>
+						&nbsp
+						<svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+							class="bi bi-info-circle" viewBox="0 0 16 16"
+							id="attachment_info_icon" data-bs-toggle="tooltip"
+							data-bs-title="You can add multiple files, but each attachment must be in 'jpg', 'jpeg', 'pdf', or 'zip' format and must not exceed 2MB.">
+  <path
+								d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
+  <path
+								d="m8.93 6.588-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533zM9 4.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0" />
+</svg>
+
+					</div>
+					<div class="col-md-4">
+						<div class="mb-3">
+							<input class="form-control" type="file" id="attachments" multiple>
+						</div>
+					</div>
+				</div>
+				<br>
+				<div>
+					<p id="showSuggestion"></p>
+				</div>
+				<div class="justify-content-end" id="sendQuotaButton">
+					<button type="submit" class="btn btn-warning" id="getQuataButton">Send
+						Quota</button>
+				</div>
+			</form>
+		</div>
+		
+		<div class="loader-overlay">
+        <div class="loader">
+            <div class="ring"></div>
+            <div class="center"> <img src="assets/images/001.png"
+                    alt="Logo"> </div>
+        </div>
+    </div>
+
+		<!-- <div class="row">
+            <form class="row g-3 needs-validation" novalidate>
+                <div class=" form-floating mb-3 col-md-4">
+                    <input type="text" class="form-control" id="floatingInput" placeholder="" required>
+                    <label for="floatingInput">First name *</label>
+                </div>
+                <div class=" form-floating mb-3 col-md-4">
+                    <input type="text" class="form-control" id="floatingInput" placeholder="">
+                    <label for="floatingInput">Company</label>
+                </div>
+                <div class=" form-floating mb-3 col-md-4">
+                    <input type="text" class="form-control" id="floatingInput" placeholder="" required>
+                    <label for="floatingInput">Mail address *</label>
+                </div>
+                <div class="col-12">
+                    <button class="btn btn-primary" type="submit">Submit form</button>
+                </div>
+            </form>
+        </div> -->
+	</div>
+
+
+
+	<div class="toast-container position-fixed bottom-0 end-1 p-3">
+		<div id="liveToast" class="toast" role="alert" aria-live="assertive"
+			aria-atomic="true">
+			<div class="toast-body" id="toast_body"></div>
+		</div>
+	</div>
+
+	<a href="https://wa.me/+919514773030" target="_blank"
+		class="whatsapp-icon"> <img src="assets/icons/whatspporiginal.svg"
+		alt="WhatsApp Icon">
+	</a>
+	<!-- main section ends -->
+
+	<footer>
+		<div class="container-fluid">
+			<div class="row justify-content-center footer">
+				<div class="col-xxl-3 col-xl-3 col-lg-3 col-md-4 col-sm-6 col-8">
+					<img src="assets/images/vcadjewel_mainlogo.png" class="img-fluid"
+						alt="...">
+				</div>
+			</div>
+			<div class="row justify-content-center footer2">
+				<div class="col-xxl-3 col-xl-3 col-lg-3 col-md-4 col-sm-6 col-7">
+					<div class="social-icon">
+						<a href=""><img src="assets/icons/facebook.svg"
+							alt="Your SVG Icon"></a>
+					</div>
+					<div class="social-icon">
+						<a href="https://www.instagram.com/vcadjewels/" target="_blank"><img
+							src="assets/icons/instagram.svg" alt="Your SVG Icon"></a>
+					</div>
+					<div class="social-icon">
+						<a href="https://wa.me/+919514773030" target="_blank"><img
+							src="assets/icons/whatsapp.svg" alt="Your SVG Icon"></a>
+					</div>
+				</div>
+			</div>
+			<div class="row justify-content-center footer3">
+				<div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-12 col-12">
+					<div>
+						<img src="assets/icons/phone.svg" alt="Contact: "><span>&nbsp;+91
+							9514773030</span>
+					</div>
+				</div>
+				<div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-12 col-12">
+					<div>
+						<img src="assets/icons/mail.svg" alt="mail: ">&nbsp;<span>vcadjewel@gmail.com</span>
+					</div>
+				</div>
+				<div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-12 col-12">
+					<div>
+						<img src="assets/icons/company.svg" alt="Company: "><span>&nbsp;Coimbatore,
+							TamilNadu </span>
+					</div>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<div class="container-fluid" style="display: none;">
+		<div>copyrights</div>
+	</div>
+
+	<script src="assets/vendors/bootstrap/js/popper.min.js"></script>
+	<script src="assets/vendors/bootstrap/js/bootstrap.min.js"></script>
+	<script src="js/common.js"></script>
+	<!-- css for header, footer & copyrights section -->
+	<script src="js/getorder.js"></script>
+</body>
+
+</html>

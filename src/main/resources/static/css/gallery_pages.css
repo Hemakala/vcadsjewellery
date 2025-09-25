@@ -1,0 +1,85 @@
+#topimage>img {
+	padding: 0px;
+	margin: 0px;
+}
+
+#topimage {
+	position: relative;
+	text-align: center;
+	color: white;
+}
+
+.centered {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	font-size: clamp(16px, 5vw, 48px);
+	padding: 28px 4px;
+	/*border: 3px solid #76195D;*/
+	width: 40%;
+	font-family: "Eras ITC", "Eras Light ITC", sans-serif;
+}
+
+#mainheading {
+	font-family: "Eras ITC", "Eras Light ITC", sans-serif;
+	color: #76195D;
+	font-size: clamp(24px, 5vw, 36px);
+	position: relative;
+	display: inline-block;
+}
+
+#mainheading::after {
+	content: '';
+	position: absolute;
+	bottom: -5px;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 48%;
+	height: 1.5px;
+	background-color: #76195D;
+}
+
+.more_visual_collections_btn {
+	background-color: #76195D !important;
+	border-color: #76195D !important;
+}
+
+.more_visual_collections_btn:hover, .more_visual_collections_btn:focus {
+	background-color: #76195D !important;
+	border-color: #76195D !important;
+	box-shadow: 0 0 10px rgba(255, 255, 255, 0.5), 0 0 20px
+		rgba(255, 255, 255, 0.3) !important;
+}
+
+.vcad_gallery_img {
+	cursor: pointer;
+	padding: 4px;
+}
+
+#imageModalLabel {
+	color: #76195D
+}
+
+.image-container {
+	padding: 8px;
+	position: relative;
+	overflow: hidden;
+	height: 200px; /* Set a fixed height for image containers */
+	width: 100%; /* Make sure image containers take full width */
+	max-width: 200px; /* Set a maximum width for uniformity */
+}
+
+.image-container img {
+	object-fit: cover;
+	/* This will ensure the image covers the entire container */
+	height: 100%; /* Make the image fill the container's height */
+	width: 100%; /* Make the image fill the container's width */
+	display: block;
+	margin: 0 auto;
+	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+#images_div {
+	min-height: 400px;
+}
